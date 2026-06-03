@@ -1,0 +1,16 @@
+.menuvertical {
+    list-style: none;
+    padding: 0;
+}
+
+.menuvertical li a {
+    display: block;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    border-bottom: 1px solid #f1e9e9;
+}
+
+.menuvertical li a:hover {
+    background: #1722c2;
+}
